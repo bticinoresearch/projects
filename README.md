@@ -12,6 +12,7 @@ A list of community projects for BTicino video intercoms (Classe 100X, Classe 30
 | [bticinoClasse300x](#bticinoclasse300x) | 🟡 | ✅ | | 1.x | builds it | ![](https://img.shields.io/github/last-commit/fquinto/bticinoClasse300x?label=) |
 | [bticino_bridge](#bticino_bridge) | | ✅ | | 1.x | ✅ | ![](https://img.shields.io/github/last-commit/fquinto/bticinoClasse300x?path=bticino_bridge&label=) |
 | [intercom-firmware-tool](#intercom-firmware-tool) | ✅ | ✅ | | 1.x | builds it | ![](https://img.shields.io/github/last-commit/jorgeavlobo/intercom-firmware-tool?label=) |
+| [bticino-c100x-firmware-tools](#bticino-c100x-firmware-tools) | ✅ | | | 1.5.8 | builds it | ![](https://img.shields.io/github/last-commit/daniel-sc/bticino-c100x-firmware-tools?label=) |
 | [c300x-root](#c300x-root) | | ✅ | | 2.0.2, 3.0.6 | provides it | ![](https://img.shields.io/github/last-commit/davemajor/c300x-root?label=) |
 | [bticino-c300x-usb-root](#bticino-c300x-usb-root) | | ✅ ¹ | | 3.0.6 · C3X2 1.x | provides it | ![](https://img.shields.io/github/last-commit/davemajor/bticino-c300x-usb-root?label=) |
 | [c300x-controller](#c300x-controller) | ✅ | ✅ | | 1.x ² | ✅ | ![](https://img.shields.io/github/last-commit/slyoldfox/c300x-controller?label=) |
@@ -57,6 +58,22 @@ Turns the official firmware you already own into a rooted image, which you flash
 **Maintainer:** [jorgeavlobo](https://github.com/jorgeavlobo) · **Devices:** Classe 300X, Classe 100X · **Firmware:** 1.x
 
 Windows tool that downloads and checks the official firmware, then builds a modified image. The image adds an MQTT daemon for Home Assistant and an on-device ffmpeg + go2rtc RTSP camera stream. You flash the image yourself with MyHOME Suite.
+
+### bticino-c100x-firmware-tools
+
+[![last commit](https://img.shields.io/github/last-commit/daniel-sc/bticino-c100x-firmware-tools)](https://github.com/daniel-sc/bticino-c100x-firmware-tools/commits/main)
+[![release](https://img.shields.io/github/v/release/daniel-sc/bticino-c100x-firmware-tools)](https://github.com/daniel-sc/bticino-c100x-firmware-tools/releases/latest)
+
+**Maintainer:** [daniel-sc](https://github.com/daniel-sc) · **Devices:** Classe 100X (Door Entry, hardware family `02.*.*`) · **Firmware:** 1.5.8 (2.x not supported)
+
+Command-line tool for macOS (Apple Silicon) and x86-64 Linux that builds custom firmware and flashes it to the unit. It:
+
+- downloads and checks the official firmware, or uses your own copy
+- adds optional SSH access and an MQTT bridge for intercom events and OpenWebNet commands
+- blocks vendor updates by default
+- flashes over USB, or over SSH on your network
+
+No MyHOME Suite needed. USB flashing has been tested on real hardware on macOS; Ubuntu Desktop support is experimental.
 
 ### c300x-root
 
